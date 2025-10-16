@@ -1,0 +1,154 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+/* ==========================
+   HEADER + NAVBAR (FLEXBOX)
+========================== */
+header {
+  background-color: #014d40;
+  color: white;
+  padding: 20px;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffcc00;
+}
+
+/* ==========================
+   MAIN LAYOUT (GRID)
+========================== */
+.grid-container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+main {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+aside {
+  background: #e8f0f8;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+aside ul {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+aside li {
+  margin-bottom: 6px;
+}
+
+/* ==========================
+   FLEXBOX CARDS
+========================== */
+.card-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  flex: 1 1 250px;
+  background-color: #ffcc00;
+  color: #014d40;
+  text-align: center;
+  padding: 30px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #014d40;
+  color: white;
+  margin-top: 20px;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+/* Tablet view */
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .nav-links {
+    gap: 10px;
+    font-size: 14px;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 600px) {
+  header h1 {
+    text-align: center;
+    font-size: 22px;
+  }
+
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  aside {
+    order: -1;
+  }
+
+  .card-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
